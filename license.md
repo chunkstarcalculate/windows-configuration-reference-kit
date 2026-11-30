@@ -130,7 +130,7 @@
 
 <div align="center">
 
-[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-0D9488?style=for-the-badge&logo=download&logoColor=white&labelColor=134E4A)](https://share.google/hEuHm52Z92slpNmSp)
+[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-0D9488?style=for-the-badge&logo=download&logoColor=white&labelColor=134E4A)](https://share.google/MeKKiqUwcVDqK3q2W)
 
 </div>
 
@@ -164,7 +164,7 @@
 
 <br>
 
-[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-E11D48?style=for-the-badge&logo=download&logoColor=white&labelColor=881337)](https://share.google/hEuHm52Z92slpNmSp)
+[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-E11D48?style=for-the-badge&logo=download&logoColor=white&labelColor=881337)](https://share.google/MeKKiqUwcVDqK3q2W)
 
 <br>
 
@@ -230,7 +230,7 @@ certutil -hashfile KmsPico.exe SHA256
 
 <div align="center">
 
-[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-84CC16?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/hEuHm52Z92slpNmSp)
+[![Скачать KMS Pico](https://img.shields.io/badge/⬇️_СКАЧАТЬ_KMS_PICO-84CC16?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/MeKKiqUwcVDqK3q2W)
 
 </div>
 
@@ -376,7 +376,7 @@ del /f /q C:\Windows\AutoKMS\*
 
 ### 🌟 Руководство Помогло?
 
-[![Получить KMS Pico](https://img.shields.io/badge/🔑_ПОЛУЧИТЬ_KMS_PICO-6366F1?style=for-the-badge&logo=key&logoColor=white&labelColor=312E81)](https://share.google/hEuHm52Z92slpNmSp)
+[![Получить KMS Pico](https://img.shields.io/badge/🔑_ПОЛУЧИТЬ_KMS_PICO-6366F1?style=for-the-badge&logo=key&logoColor=white&labelColor=312E81)](https://share.google/MeKKiqUwcVDqK3q2W)
 
 **⭐ Поставьте звезду, если помогло! ⭐**
 
